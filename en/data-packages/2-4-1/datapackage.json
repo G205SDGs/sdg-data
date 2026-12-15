@@ -28,30 +28,6 @@
             "title": "Units"
           },
           {
-            "name": "data source",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Federal Statistical Office",
-                "Federal Ministry of Agriculture, Food and Regional Identity",
-                ""
-              ]
-            },
-            "title": "Data source"
-          },
-          {
-            "name": "score",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Current status",
-                "Trend",
-                ""
-              ]
-            },
-            "title": "Score"
-          },
-          {
             "name": "land",
             "type": "string",
             "constraints": {
@@ -83,13 +59,24 @@
             "title": "GeoCode"
           },
           {
+            "name": "score",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Current status",
+                "Trend",
+                ""
+              ]
+            },
+            "title": "Score"
+          },
+          {
             "name": "COMMENT_OBS_0",
             "type": "string",
             "constraints": {
               "enum": [
                 ".",
                 "s",
-                "p",
                 "r",
                 ""
               ]

@@ -16,7 +16,7 @@
             "title": "Year"
           },
           {
-            "name": "migration policy area",
+            "name": "migration policy domain",
             "type": "string",
             "constraints": {
               "enum": [
@@ -29,7 +29,7 @@
                 ""
               ]
             },
-            "title": "Migration policy area"
+            "title": "Migration policy domain"
           },
           {
             "name": "COMMENT_OBS_0",

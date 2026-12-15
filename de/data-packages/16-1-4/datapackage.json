@@ -16,6 +16,18 @@
             "title": "Jahr"
           },
           {
+            "name": "time of day",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Nach Einbruch der Dunkelheit",
+                "Tagsüber",
+                ""
+              ]
+            },
+            "title": "Tageszeit"
+          },
+          {
             "name": "sex",
             "type": "string",
             "constraints": {
@@ -95,9 +107,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (nach Einbruch der Dunkelheit)",
-                "(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (tagsüber)",
-                "Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt",
+                "(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung",
+                "Bevölkerung, für die Kriminalität, Gewalt oder Vandalismus in ihrer Wohnumgebung kein Problem darstellt",
                 ""
               ]
             },

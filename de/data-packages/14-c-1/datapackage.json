@@ -16,22 +16,23 @@
             "title": "Jahr"
           },
           {
-            "name": "timeseries",
+            "name": "ratification/accession and national implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "Punktzahl der Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen",
-                "Punktzahl für die Ratifikation und den Beitritt zu dem Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen",
+                "Ratifizierung und Beitritt",
+                "Umsetzung",
                 ""
               ]
             },
-            "title": "Zeitreihe"
+            "title": "Ratifizierung/Beitritt und nationale Umsetzung"
           },
           {
             "name": "COMMENT_OBS_0",
-            "type": "number",
+            "type": "string",
             "constraints": {
               "enum": [
+                "|",
                 ""
               ]
             },

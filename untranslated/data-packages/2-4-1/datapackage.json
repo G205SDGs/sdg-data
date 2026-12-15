@@ -26,28 +26,6 @@
             }
           },
           {
-            "name": "data source",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "federal statistical office",
-                "federal ministry of agriculture, food and regional identity",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "score",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "current status",
-                "trend",
-                ""
-              ]
-            }
-          },
-          {
             "name": "land",
             "type": "string",
             "constraints": {
@@ -77,13 +55,23 @@
             "type": "string"
           },
           {
+            "name": "score",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "current status",
+                "trend",
+                ""
+              ]
+            }
+          },
+          {
             "name": "COMMENT_OBS_0",
             "type": "string",
             "constraints": {
               "enum": [
                 ".",
                 "s",
-                "p",
                 "r",
                 ""
               ]

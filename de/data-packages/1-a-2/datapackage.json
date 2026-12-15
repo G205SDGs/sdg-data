@@ -16,17 +16,17 @@
             "title": "Jahr"
           },
           {
-            "name": "typ of essential service",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "Gesundheit",
-                "Bildung",
+                "Gesundheitswesen",
+                "Bildungswesen",
                 "Soziale Sicherung",
                 ""
               ]
             },
-            "title": "Art der Grundleistung"
+            "title": "Aufgabenbereich des Staates"
           },
           {
             "name": "COMMENT_OBS_0",

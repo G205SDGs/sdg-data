@@ -47,7 +47,6 @@
             "constraints": {
               "enum": [
                 ".",
-                "r",
                 ""
               ]
             },

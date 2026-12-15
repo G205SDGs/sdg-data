@@ -16,17 +16,17 @@
             "title": "Year"
           },
           {
-            "name": "typ of essential service",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "Health",
+                "Health service",
                 "Education",
-                "Social protection",
+                "Social security",
                 ""
               ]
             },
-            "title": "Typ of essential service"
+            "title": "Functions of government"
           },
           {
             "name": "COMMENT_OBS_0",

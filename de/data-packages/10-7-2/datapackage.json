@@ -16,20 +16,20 @@
             "title": "Jahr"
           },
           {
-            "name": "migration policy area",
+            "name": "migration policy domain",
             "type": "string",
             "constraints": {
               "enum": [
-                "1) Rechte von Migranten",
-                "2) Gesamtheitliche/Evidenzbasierte Politik",
-                "3) Zusammenarbeit und Partnerschaften",
-                "4) Sozioökonomisches Wohlbefinden",
-                "5) Mobilitätsdimensionen von Krisen",
-                "6) Sichere, geordnete und reguläre Migration",
+                "1) Rechte von Migrantinnen und Migranten",
+                "2) Gesamtstaatliche/Evidenzbasierte Politik",
+                "3) \tZusammenarbeit und Partnerschaften",
+                "4) \tSozioökonomisches Wohlergehen",
+                "5) \tMobilitätsdimensionen von Krisen",
+                "6) \tSichere, geordnete und reguläre Migration",
                 ""
               ]
             },
-            "title": "Migrationspolitischer Bereich"
+            "title": "Migrationspolitischer Themenbereich"
           },
           {
             "name": "COMMENT_OBS_0",

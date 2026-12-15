@@ -28,30 +28,6 @@
             "title": "Units"
           },
           {
-            "name": "data source",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Statistisches Bundesamt",
-                "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
-                ""
-              ]
-            },
-            "title": "Datenquelle"
-          },
-          {
-            "name": "score",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Aktueller Stand",
-                "Trend",
-                ""
-              ]
-            },
-            "title": "Punktwert"
-          },
-          {
             "name": "land",
             "type": "string",
             "constraints": {
@@ -83,13 +59,24 @@
             "title": "GeoCode"
           },
           {
+            "name": "score",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Aktueller Stand",
+                "Trend",
+                ""
+              ]
+            },
+            "title": "Punktwert"
+          },
+          {
             "name": "COMMENT_OBS_0",
             "type": "string",
             "constraints": {
               "enum": [
                 ".",
                 "s",
-                "p",
                 "r",
                 ""
               ]

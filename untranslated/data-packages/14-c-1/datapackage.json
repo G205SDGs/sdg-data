@@ -15,21 +15,22 @@
             "type": "integer"
           },
           {
-            "name": "timeseries",
+            "name": "ratification/accession and national implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "score for the implementation of unclos and ist two implementing agreements",
-                "score for the ratification of and accession to unclos and ist two implementing agreements",
+                "ratification and accession",
+                "implementation",
                 ""
               ]
             }
           },
           {
             "name": "COMMENT_OBS_0",
-            "type": "number",
+            "type": "string",
             "constraints": {
               "enum": [
+                "|",
                 ""
               ]
             }

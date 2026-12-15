@@ -11,7 +11,9 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2019,Kilogramm pro Kopf,,.,,,a) Aufkommen gefährlicher Abfälle,
 2020,Kilogramm pro Kopf,,,,,a) Aufkommen gefährlicher Abfälle,282.0
 2021,Kilogramm pro Kopf,,.,,,a) Aufkommen gefährlicher Abfälle,
-2022,Kilogramm pro Kopf,,r,,,a) Aufkommen gefährlicher Abfälle,274.0
+2022,Kilogramm pro Kopf,,,,,a) Aufkommen gefährlicher Abfälle,274.0
+2023,Kilogramm pro Kopf,,.,,,a) Aufkommen gefährlicher Abfälle,
+2024,Kilogramm pro Kopf,,,,,a) Aufkommen gefährlicher Abfälle,267.0
 2010,Prozent,,,,,b) Behandelte gefährliche Abfälle,100.0
 2011,Prozent,,.,,,b) Behandelte gefährliche Abfälle,
 2012,Prozent,,,,,b) Behandelte gefährliche Abfälle,100.0
@@ -25,6 +27,8 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2020,Prozent,,,,,b) Behandelte gefährliche Abfälle,100.0
 2021,Prozent,,.,,,b) Behandelte gefährliche Abfälle,
 2022,Prozent,,,,,b) Behandelte gefährliche Abfälle,100.0
+2023,Prozent,,.,,,b) Behandelte gefährliche Abfälle,
+2024,Prozent,,,,,b) Behandelte gefährliche Abfälle,100.0
 2010,Prozent,Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,13.6
 2011,Prozent,Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
 2012,Prozent,Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,15.0
@@ -38,6 +42,8 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2020,Prozent,Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,14.3
 2021,Prozent,Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
 2022,Prozent,Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,13.9
+2023,Prozent,Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
+2024,Prozent,Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,13.2
 2010,Prozent,Verbrennung,,,,b) Behandelte gefährliche Abfälle,5.9
 2011,Prozent,Verbrennung,.,,,b) Behandelte gefährliche Abfälle,
 2012,Prozent,Verbrennung,,,,b) Behandelte gefährliche Abfälle,5.4
@@ -51,7 +57,9 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2020,Prozent,Verbrennung,,,,b) Behandelte gefährliche Abfälle,4.9
 2021,Prozent,Verbrennung,.,,,b) Behandelte gefährliche Abfälle,
 2022,Prozent,Verbrennung,,,,b) Behandelte gefährliche Abfälle,4.4
-2010,Prozent,Verwertung anderer als die der Energierückgewinnung,r,,,b) Behandelte gefährliche Abfälle,59.5
+2023,Prozent,Verbrennung,.,,,b) Behandelte gefährliche Abfälle,
+2024,Prozent,Verbrennung,,,,b) Behandelte gefährliche Abfälle,4.4
+2010,Prozent,Verwertung anderer als die der Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,59.5
 2011,Prozent,Verwertung anderer als die der Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
 2012,Prozent,Verwertung anderer als die der Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,56.5
 2013,Prozent,Verwertung anderer als die der Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
@@ -64,6 +72,8 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2020,Prozent,Verwertung anderer als die der Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,55.5
 2021,Prozent,Verwertung anderer als die der Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
 2022,Prozent,Verwertung anderer als die der Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,56.0
+2023,Prozent,Verwertung anderer als die der Energierückgewinnung,.,,,b) Behandelte gefährliche Abfälle,
+2024,Prozent,Verwertung anderer als die der Energierückgewinnung,,,,b) Behandelte gefährliche Abfälle,56.6
 2010,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,,,,b) Behandelte gefährliche Abfälle,20.9
 2011,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,.,,,b) Behandelte gefährliche Abfälle,
 2012,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,,,,b) Behandelte gefährliche Abfälle,23.1
@@ -77,3 +87,5 @@ Year,Units,Art der Abfallbehandlung,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Se
 2020,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,,,,b) Behandelte gefährliche Abfälle,25.4
 2021,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,.,,,b) Behandelte gefährliche Abfälle,
 2022,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,,,,b) Behandelte gefährliche Abfälle,25.7
+2023,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,.,,,b) Behandelte gefährliche Abfälle,
+2024,Prozent,Ablagerung auf oder im Boden und Bodenbehandlung und Freisetzung in Gewässern,,,,b) Behandelte gefährliche Abfälle,25.8

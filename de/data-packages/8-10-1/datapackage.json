@@ -20,8 +20,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "a) Zweigstellen von Zahlungsverkehrsdienstleistern",
-                "b) Bankautomaten von inländischen Zahlungsdienstleistern",
+                "a) Zweigstellen",
+                "b) Bankautomaten",
                 ""
               ]
             },

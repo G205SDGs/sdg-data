@@ -9,10 +9,11 @@ Year,Standardrechnungssystem (der VGR),COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2
 2017,,,,,10.0
 2018,,,,,10.0
 2019,,,,,10.0
-2020,,r,,,10.0
-2021,,r,,,10.0
-2022,,r,,,10.0
-2023,,,,,2.0
+2020,,,,,10.0
+2021,,,,,10.0
+2022,,,,,10.0
+2023,,r,,,9.0
+2024,,,,,2.0
 2010,SEEA-Tabellen,,,,3.0
 2011,SEEA-Tabellen,,,,3.0
 2012,SEEA-Tabellen,,,,3.0
@@ -23,10 +24,11 @@ Year,Standardrechnungssystem (der VGR),COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2
 2017,SEEA-Tabellen,,,,3.0
 2018,SEEA-Tabellen,,,,3.0
 2019,SEEA-Tabellen,,,,3.0
-2020,SEEA-Tabellen,r,,,3.0
-2021,SEEA-Tabellen,r,,,3.0
-2022,SEEA-Tabellen,r,,,3.0
+2020,SEEA-Tabellen,,,,3.0
+2021,SEEA-Tabellen,,,,3.0
+2022,SEEA-Tabellen,,,,3.0
 2023,SEEA-Tabellen,,,,2.0
+2024,SEEA-Tabellen,,,,2.0
 2010,TSA-Tabellen,,,,7.0
 2011,TSA-Tabellen,,,,0.0
 2012,TSA-Tabellen,,,,0.0
@@ -40,4 +42,5 @@ Year,Standardrechnungssystem (der VGR),COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2
 2020,TSA-Tabellen,,,,7.0
 2021,TSA-Tabellen,,,,7.0
 2022,TSA-Tabellen,,,,7.0
-2023,TSA-Tabellen,…,,,
+2023,TSA-Tabellen,,,,7.0
+2024,TSA-Tabellen,,,,

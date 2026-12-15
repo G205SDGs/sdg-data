@@ -9,10 +9,11 @@ Year,standard accounting system,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,,,,,10.0
 2018,,,,,10.0
 2019,,,,,10.0
-2020,,r,,,10.0
-2021,,r,,,10.0
-2022,,r,,,10.0
-2023,,,,,2.0
+2020,,,,,10.0
+2021,,,,,10.0
+2022,,,,,10.0
+2023,,r,,,9.0
+2024,,,,,2.0
 2010,seea tables,,,,3.0
 2011,seea tables,,,,3.0
 2012,seea tables,,,,3.0
@@ -23,10 +24,11 @@ Year,standard accounting system,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,seea tables,,,,3.0
 2018,seea tables,,,,3.0
 2019,seea tables,,,,3.0
-2020,seea tables,r,,,3.0
-2021,seea tables,r,,,3.0
-2022,seea tables,r,,,3.0
+2020,seea tables,,,,3.0
+2021,seea tables,,,,3.0
+2022,seea tables,,,,3.0
 2023,seea tables,,,,2.0
+2024,seea tables,,,,2.0
 2010,tsa tables,,,,7.0
 2011,tsa tables,,,,0.0
 2012,tsa tables,,,,0.0
@@ -40,4 +42,5 @@ Year,standard accounting system,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2020,tsa tables,,,,7.0
 2021,tsa tables,,,,7.0
 2022,tsa tables,,,,7.0
-2023,tsa tables,…,,,
+2023,tsa tables,,,,7.0
+2024,tsa tables,,,,

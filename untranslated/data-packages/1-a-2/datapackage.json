@@ -15,13 +15,13 @@
             "type": "integer"
           },
           {
-            "name": "typ of essential service",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "health",
+                "health service",
                 "education",
-                "social protection",
+                "social security",
                 ""
               ]
             }

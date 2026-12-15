@@ -20,8 +20,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "a) Branches of payment service providers",
-                "b) ATMs of national payment service providers",
+                "(a) Branches",
+                "(b) ATMs",
                 ""
               ]
             },

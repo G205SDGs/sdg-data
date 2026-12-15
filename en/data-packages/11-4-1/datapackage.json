@@ -16,16 +16,16 @@
             "title": "Year"
           },
           {
-            "name": "time series",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "Protection of biodiversity and landscape (COFOG 5.4)",
-                "Cultural services (COFOG 8.2)",
+                "Protection of biodiversity and landscape",
+                "Cultural services",
                 ""
               ]
             },
-            "title": "Time series"
+            "title": "Functions of government"
           },
           {
             "name": "COMMENT_OBS_0",

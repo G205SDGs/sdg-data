@@ -16,22 +16,23 @@
             "title": "Year"
           },
           {
-            "name": "timeseries",
+            "name": "ratification/accession and national implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "Score for the implementation of UNCLOS and ist two implementing agreements",
-                "Score for the ratification of and accession to UNCLOS and ist two implementing agreements",
+                "Ratification and accession",
+                "Implementation",
                 ""
               ]
             },
-            "title": "Time series"
+            "title": "Ratification/accession and national implementation"
           },
           {
             "name": "COMMENT_OBS_0",
-            "type": "number",
+            "type": "string",
             "constraints": {
               "enum": [
+                "|",
                 ""
               ]
             },

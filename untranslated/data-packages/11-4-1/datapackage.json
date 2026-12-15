@@ -15,12 +15,12 @@
             "type": "integer"
           },
           {
-            "name": "time series",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "protection of biodiversity and landscape (cofog 5.4)",
-                "cultural services (cofog 8.2)",
+                "protection of biodiversity and landscape",
+                "cultural services",
                 ""
               ]
             }

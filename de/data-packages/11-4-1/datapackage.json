@@ -16,16 +16,16 @@
             "title": "Jahr"
           },
           {
-            "name": "time series",
+            "name": "functions of government",
             "type": "string",
             "constraints": {
               "enum": [
-                "Arten- und Landschaftsschutz (COFOG 5.4)",
-                "Kultur (COFOG 8.2)",
+                "Arten- und Landschaftsschutz",
+                "Kultur",
                 ""
               ]
             },
-            "title": "Zeitreihe"
+            "title": "Aufgabenbereich des Staates"
           },
           {
             "name": "COMMENT_OBS_0",

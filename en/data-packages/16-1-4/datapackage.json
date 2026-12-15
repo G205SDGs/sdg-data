@@ -16,6 +16,18 @@
             "title": "Year"
           },
           {
+            "name": "time of day",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "After dark",
+                "During the day",
+                ""
+              ]
+            },
+            "title": "Time of day"
+          },
+          {
             "name": "sex",
             "type": "string",
             "constraints": {
@@ -95,9 +107,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Feeling of (in)security of the population in its neighbourhood (after dark)",
-                "Feeling of (in)security of the population in its neighbourhood (during the day)",
-                "Population not living in an area with crime, violence or vandalism",
+                "Feeling of (in)security of the population in its neighbourhood",
+                "Population who do not consider crime, violence or vandalism in their neighbourhood to be a problem",
                 ""
               ]
             },
