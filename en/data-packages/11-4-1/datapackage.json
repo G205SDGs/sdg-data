@@ -16,7 +16,7 @@
             "title": "Year"
           },
           {
-            "name": "functions of government",
+            "name": "function of government",
             "type": "string",
             "constraints": {
               "enum": [
@@ -25,7 +25,7 @@
                 ""
               ]
             },
-            "title": "Functions of government"
+            "title": "Function of government"
           },
           {
             "name": "COMMENT_OBS_0",

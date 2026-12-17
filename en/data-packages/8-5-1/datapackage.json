@@ -28,6 +28,45 @@
             "title": "Units"
           },
           {
+            "name": "age group",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "24 years and younger",
+                "25 to under 30 years",
+                "30 to under 35 years",
+                "35 to under 40 years",
+                "40 to under 45 years",
+                "45 to under 50 years",
+                "50 to under 55 years",
+                "55 to under 60 years",
+                "60 to under 65 years",
+                "65 years and older",
+                ""
+              ]
+            },
+            "title": "Age group"
+          },
+          {
+            "name": "occupation",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Managers",
+                "Professionals",
+                "Technicians and associate professionals",
+                "Clerical support workers",
+                "Service and sales workers",
+                "Skilled agricultural, forestry and fishery workers",
+                "Craft and related trades workers",
+                "Plant and machine operators and assemblers",
+                "Elementary occupations",
+                ""
+              ]
+            },
+            "title": "Occupation"
+          },
+          {
             "name": "sex",
             "type": "string",
             "constraints": {
@@ -40,7 +79,7 @@
             "title": "Sex"
           },
           {
-            "name": "länder",
+            "name": "land",
             "type": "string",
             "constraints": {
               "enum": [
@@ -63,7 +102,7 @@
                 ""
               ]
             },
-            "title": "Länder"
+            "title": "Land"
           },
           {
             "name": "GeoCode",
@@ -108,7 +147,7 @@
             "constraints": {
               "enum": [
                 "Average hourly earnings of employees",
-                "Gender Pay Gap",
+                "Unadjusted Gender Pay Gap",
                 ""
               ]
             },

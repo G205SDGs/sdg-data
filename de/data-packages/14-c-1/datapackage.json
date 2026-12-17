@@ -20,8 +20,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Ratifizierung und Beitritt",
-                "Umsetzung",
+                "Ratifizierung/Beitritt",
+                "Nationale Umsetzung",
                 ""
               ]
             },

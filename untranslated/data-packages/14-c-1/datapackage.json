@@ -19,8 +19,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "ratification and accession",
-                "implementation",
+                "ratification/accession",
+                "national implementation",
                 ""
               ]
             }
